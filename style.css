@@ -94,3 +94,19 @@ input[type="search"], select {
 }
 
 .visor { width: 100%; height: 460px; border: 1px solid #c3ccd6; border-radius: 8px; margin-top: 8px; background: #fff; }
+
+.docbar { display: grid; gap: 8px; margin-bottom: 12px; background: #fff; border: 1px solid #e1e6ec; border-radius: 10px; padding: 12px; }
+.docbar label { font-size: 0.85rem; color: #546372; }
+.btn {
+  display: inline-block;
+  text-align: center;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #0f3d5e;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.diploma { margin-top: 10px; border-top: 1px dashed #c3ccd6; padding-top: 10px; display: grid; gap: 8px; }
+.diploma img { width: 100%; height: auto; border: 1px solid #d9e0e7; border-radius: 6px; background: #fff; user-select: none; -webkit-user-drag: none; }
+.sindip { margin-top: 8px; font-size: 0.85rem; color: #546372; font-style: italic; }

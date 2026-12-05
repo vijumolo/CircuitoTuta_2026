@@ -9,7 +9,9 @@
   "equipo": "Team Medellín EPM",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-2-Diego-Andres-CAMARGO-PINEDA.jpg",
+  "descarga": "docs/diplomas/diploma-2-Diego-Andres-CAMARGO-PINEDA.pdf"
  },
  {
   "id": "D02",
@@ -21,7 +23,9 @@
   "equipo": "Club deportivo orgullo Santa Roseño",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:06, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:06, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-14-Faber-Manuel-CUCAITA-MORALES.jpg",
+  "descarga": "docs/diplomas/diploma-14-Faber-Manuel-CUCAITA-MORALES.pdf"
  },
  {
   "id": "D03",
@@ -33,7 +37,9 @@
   "equipo": "Flia. Molano Guatibonza",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-18-Jhon-Hayder-GUATIBONZA-BECERRA.jpg",
+  "descarga": "docs/diplomas/diploma-18-Jhon-Hayder-GUATIBONZA-BECERRA.pdf"
  },
  {
   "id": "D04",
@@ -45,7 +51,9 @@
   "equipo": "Super tienda la 26",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:04, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:04, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-20-Edwin-Alejandro-PATINO-BELLO.jpg",
+  "descarga": "docs/diplomas/diploma-20-Edwin-Alejandro-PATINO-BELLO.pdf"
  },
  {
   "id": "D05",
@@ -57,7 +65,9 @@
   "equipo": "TEAM KSPO",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-21-Maicol-Stiven-HERNANDEZ.jpg",
+  "descarga": "docs/diplomas/diploma-21-Maicol-Stiven-HERNANDEZ.pdf"
  },
  {
   "id": "D06",
@@ -69,7 +79,9 @@
   "equipo": "Pedaleando por Ventaquemada",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-23-Sebastian-AREVALO-MOYA.jpg",
+  "descarga": "docs/diplomas/diploma-23-Sebastian-AREVALO-MOYA.pdf"
  },
  {
   "id": "D07",
@@ -81,7 +93,9 @@
   "equipo": "Team Medellín EPM",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:44, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:44, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-24-Yeferson-Cebastian-CAMARGO-PINEDA.jpg",
+  "descarga": "docs/diplomas/diploma-24-Yeferson-Cebastian-CAMARGO-PINEDA.pdf"
  },
  {
   "id": "D08",
@@ -93,7 +107,9 @@
   "equipo": "Gw Erco Sporfitness Autoservicio Doña Famy",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 0:33:15, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 0:33:15, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-27-Juan-Sebastian-PINILLA-BOLIVAR.jpg",
+  "descarga": "docs/diplomas/diploma-27-Juan-Sebastian-PINILLA-BOLIVAR.pdf"
  },
  {
   "id": "D09",
@@ -105,7 +121,9 @@
   "equipo": "Team FunGero Redservi Tibana Umbita",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 0:15:42, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 0:15:42, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-36-Yeison-Sebastian-CRUZ-ARIAS.jpg",
+  "descarga": "docs/diplomas/diploma-36-Yeison-Sebastian-CRUZ-ARIAS.pdf"
  },
  {
   "id": "D10",
@@ -117,7 +135,9 @@
   "equipo": "Team FunGero Redservi Tibana Umbita",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:04, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:04, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-37-Jack-Brandon-VARGAS-HERRERA.jpg",
+  "descarga": "docs/diplomas/diploma-37-Jack-Brandon-VARGAS-HERRERA.pdf"
  },
  {
   "id": "D11",
@@ -129,7 +149,9 @@
   "equipo": "Team FunGero Redservi Tibana Umbita",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-39-Samuel-Eduardo-LEON-SUESCA.jpg",
+  "descarga": "docs/diplomas/diploma-39-Samuel-Eduardo-LEON-SUESCA.pdf"
  },
  {
   "id": "D12",
@@ -141,7 +163,9 @@
   "equipo": "El gran pollo",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:58, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:58, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-40-Jhon-Fredy-PAVA-BELLO.jpg",
+  "descarga": "docs/diplomas/diploma-40-Jhon-Fredy-PAVA-BELLO.pdf"
  },
  {
   "id": "D13",
@@ -153,7 +177,9 @@
   "equipo": "club Daniel Rincon",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:45, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:45, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-43-Kenneth-Mario-Renato-PAVA-OJEDA.jpg",
+  "descarga": "docs/diplomas/diploma-43-Kenneth-Mario-Renato-PAVA-OJEDA.pdf"
  },
  {
   "id": "D14",
@@ -165,7 +191,9 @@
   "equipo": "Club Daniel Rincon",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:05, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:05, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-44-David-Gustavo-VARGAS-VELANDIA.jpg",
+  "descarga": "docs/diplomas/diploma-44-David-Gustavo-VARGAS-VELANDIA.pdf"
  },
  {
   "id": "D15",
@@ -177,7 +205,9 @@
   "equipo": "MR2 Paipa",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-53-Diego-Alejandro-PARDO-ROJAS.jpg",
+  "descarga": "docs/diplomas/diploma-53-Diego-Alejandro-PARDO-ROJAS.pdf"
  },
  {
   "id": "D16",
@@ -189,7 +219,9 @@
   "equipo": "Real Cycling",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-55-Miller-Esteban-PLAZAS-CAMARGO.jpg",
+  "descarga": "docs/diplomas/diploma-55-Miller-Esteban-PLAZAS-CAMARGO.pdf"
  },
  {
   "id": "D17",
@@ -201,7 +233,9 @@
   "equipo": "Team Kronos MTR",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-56-Andres-Felipe-FERRUCHO-BAYONA.jpg",
+  "descarga": "docs/diplomas/diploma-56-Andres-Felipe-FERRUCHO-BAYONA.pdf"
  },
  {
   "id": "D18",
@@ -213,7 +247,9 @@
   "equipo": "Team Celucambio",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:15:02, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-57-Andres-Felipe-CANGREJO-VANEGAS.jpg",
+  "descarga": "docs/diplomas/diploma-57-Andres-Felipe-CANGREJO-VANEGAS.pdf"
  },
  {
   "id": "D19",
@@ -225,7 +261,9 @@
   "equipo": "HyF Kronos",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-59-Jhojan-Sneider-QUINTERO-BERNAL.jpg",
+  "descarga": "docs/diplomas/diploma-59-Jhojan-Sneider-QUINTERO-BERNAL.pdf"
  },
  {
   "id": "D20",
@@ -237,7 +275,9 @@
   "equipo": "Gobernación del Putumayo bisicletas",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 0:53:09, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 0:53:09, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-60-Jhonatan-David-SANCHEZ-TORRES.jpg",
+  "descarga": "docs/diplomas/diploma-60-Jhonatan-David-SANCHEZ-TORRES.pdf"
  },
  {
   "id": "D21",
@@ -249,7 +289,9 @@
   "equipo": "GW Erco Sportfitness Leonardo Avila Liberal",
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-69-Robinson-Fabian-LOPEZ-RIVERA.jpg",
+  "descarga": "docs/diplomas/diploma-69-Robinson-Fabian-LOPEZ-RIVERA.pdf"
  },
  {
   "id": "D22",
@@ -261,7 +303,9 @@
   "equipo": null,
   "posicion_en_etapa": null,
   "estado_clasificacion": "DNF",
-  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF."
+  "observacion": "Diferencia entre documentos: el diploma muestra tiempo 1:16:03, pero la clasificación ELITE/SUB23 indica DNF (no terminó). Se muestran ambos datos tal como aparecen en cada PDF.",
+  "imagen": "docs/diplomas/diploma-73-David-Alejandro-GONZALEZ.jpg",
+  "descarga": "docs/diplomas/diploma-73-David-Alejandro-GONZALEZ.pdf"
  },
  {
   "id": "D23",
@@ -273,7 +317,9 @@
   "equipo": "Team Medellín EPM",
   "posicion_en_etapa": 1,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-1-Wilmar-Andres-PAREDES.jpg",
+  "descarga": "docs/diplomas/diploma-1-Wilmar-Andres-PAREDES.pdf"
  },
  {
   "id": "D24",
@@ -285,7 +331,9 @@
   "equipo": "GW Erco Sporfitness Autoservicio Doña Famy",
   "posicion_en_etapa": 2,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-68-Jefferson-Armando-RUIZ-ACUNA.jpg",
+  "descarga": "docs/diplomas/diploma-68-Jefferson-Armando-RUIZ-ACUNA.pdf"
  },
  {
   "id": "D25",
@@ -297,7 +345,9 @@
   "equipo": "Gi Group Simoldes",
   "posicion_en_etapa": 3,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-70-Adrian-Camilo-BUSTAMANTE-RUDA.jpg",
+  "descarga": "docs/diplomas/diploma-70-Adrian-Camilo-BUSTAMANTE-RUDA.pdf"
  },
  {
   "id": "D26",
@@ -309,7 +359,9 @@
   "equipo": "Juan Ca Punta de Anca",
   "posicion_en_etapa": 4,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-67-David-Alejandro-CAMARGO-HERNANDEZ.jpg",
+  "descarga": "docs/diplomas/diploma-67-David-Alejandro-CAMARGO-HERNANDEZ.pdf"
  },
  {
   "id": "D27",
@@ -321,7 +373,9 @@
   "equipo": "Club Daniel Rincón",
   "posicion_en_etapa": 5,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-13-Sebastian-ALBARRACIN-FONSECA.jpg",
+  "descarga": "docs/diplomas/diploma-13-Sebastian-ALBARRACIN-FONSECA.pdf"
  },
  {
   "id": "D28",
@@ -333,7 +387,9 @@
   "equipo": "Team Sistecredito",
   "posicion_en_etapa": 6,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-30-Robert-Andres-PLAZAS-FONSECA.jpg",
+  "descarga": "docs/diplomas/diploma-30-Robert-Andres-PLAZAS-FONSECA.pdf"
  },
  {
   "id": "D29",
@@ -345,7 +401,9 @@
   "equipo": "Hino one la red suzuki",
   "posicion_en_etapa": 7,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-4-Jeisson-Ferney-CASALLAS.jpg",
+  "descarga": "docs/diplomas/diploma-4-Jeisson-Ferney-CASALLAS.pdf"
  },
  {
   "id": "D30",
@@ -357,7 +415,9 @@
   "equipo": "Team Sistecredito",
   "posicion_en_etapa": 8,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-6-Jose-Misael-URIAN-CARO.jpg",
+  "descarga": "docs/diplomas/diploma-6-Jose-Misael-URIAN-CARO.pdf"
  },
  {
   "id": "D31",
@@ -369,7 +429,9 @@
   "equipo": "Hino one la red suzuki",
   "posicion_en_etapa": 9,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-77-Cesar-Nicolas-PAREDES.jpg",
+  "descarga": "docs/diplomas/diploma-77-Cesar-Nicolas-PAREDES.pdf"
  },
  {
   "id": "D32",
@@ -381,7 +443,9 @@
   "equipo": "Club evolución tútence",
   "posicion_en_etapa": 10,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-11-Anderson-CASTRO.jpg",
+  "descarga": "docs/diplomas/diploma-11-Anderson-CASTRO.pdf"
  },
  {
   "id": "D33",
@@ -393,7 +457,9 @@
   "equipo": "NU Colombia",
   "posicion_en_etapa": 11,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-74-Alejandro-PENA-RODRIGUEZ.jpg",
+  "descarga": "docs/diplomas/diploma-74-Alejandro-PENA-RODRIGUEZ.pdf"
  },
  {
   "id": "D34",
@@ -405,7 +471,9 @@
   "equipo": "Independiente",
   "posicion_en_etapa": 12,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-58-Juan-Sebastian-SAENZ-MARIN.jpg",
+  "descarga": "docs/diplomas/diploma-58-Juan-Sebastian-SAENZ-MARIN.pdf"
  },
  {
   "id": "D35",
@@ -417,7 +485,9 @@
   "equipo": "Team Sistecredito",
   "posicion_en_etapa": 13,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-76-Juan-David-URIAN-CARO.jpg",
+  "descarga": "docs/diplomas/diploma-76-Juan-David-URIAN-CARO.pdf"
  },
  {
   "id": "D36",
@@ -429,7 +499,9 @@
   "equipo": "Team libertad",
   "posicion_en_etapa": 14,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-47-Juan-Diego-ESTUPINAN-DIAZ.jpg",
+  "descarga": "docs/diplomas/diploma-47-Juan-Diego-ESTUPINAN-DIAZ.pdf"
  },
  {
   "id": "D37",
@@ -441,7 +513,9 @@
   "equipo": "Club Daniel Rincón",
   "posicion_en_etapa": 15,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-45-Nelson-Fabian-JIMENEZ-MAYORGA.jpg",
+  "descarga": "docs/diplomas/diploma-45-Nelson-Fabian-JIMENEZ-MAYORGA.pdf"
  },
  {
   "id": "D38",
@@ -453,7 +527,9 @@
   "equipo": "Colombielas",
   "posicion_en_etapa": 16,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-49-Johan-Sneider-HERNANDEZ-FERNANDEZ.jpg",
+  "descarga": "docs/diplomas/diploma-49-Johan-Sneider-HERNANDEZ-FERNANDEZ.pdf"
  },
  {
   "id": "D39",
@@ -465,7 +541,9 @@
   "equipo": "Odl team arepas sumerced",
   "posicion_en_etapa": 17,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-5-Andres-MANCIPE.jpg",
+  "descarga": "docs/diplomas/diploma-5-Andres-MANCIPE.pdf"
  },
  {
   "id": "D40",
@@ -477,7 +555,9 @@
   "equipo": "Team libertad",
   "posicion_en_etapa": 18,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-48-Yeferson-johani-OLIVARES-FUENTES.jpg",
+  "descarga": "docs/diplomas/diploma-48-Yeferson-johani-OLIVARES-FUENTES.pdf"
  },
  {
   "id": "D41",
@@ -489,7 +569,9 @@
   "equipo": "Juan Ca Punta de Anca",
   "posicion_en_etapa": 19,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-17-Ivan-Arturo-OJEDA-SOLANO.jpg",
+  "descarga": "docs/diplomas/diploma-17-Ivan-Arturo-OJEDA-SOLANO.pdf"
  },
  {
   "id": "D42",
@@ -501,7 +583,9 @@
   "equipo": "Independiente",
   "posicion_en_etapa": 20,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-19-Steban-LIZCA-CARPETA.jpg",
+  "descarga": "docs/diplomas/diploma-19-Steban-LIZCA-CARPETA.pdf"
  },
  {
   "id": "D43",
@@ -513,7 +597,9 @@
   "equipo": "Leonardo Avila Liberal 101-Santa Barbara",
   "posicion_en_etapa": 21,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-66-Edwin-Fabian-RUBIO-SIERRA.jpg",
+  "descarga": "docs/diplomas/diploma-66-Edwin-Fabian-RUBIO-SIERRA.pdf"
  },
  {
   "id": "D44",
@@ -525,7 +611,9 @@
   "equipo": "SHC- Cycling Team-Papa",
   "posicion_en_etapa": 22,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-34-Brandon-Yesid-URREGO-VRGARA.jpg",
+  "descarga": "docs/diplomas/diploma-34-Brandon-Yesid-URREGO-VRGARA.pdf"
  },
  {
   "id": "D45",
@@ -537,7 +625,9 @@
   "equipo": "Cajica",
   "posicion_en_etapa": 23,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-64-Juan-David-BERNAL-RINCON.jpg",
+  "descarga": "docs/diplomas/diploma-64-Juan-David-BERNAL-RINCON.pdf"
  },
  {
   "id": "D46",
@@ -549,7 +639,9 @@
   "equipo": "CRIC Nacional",
   "posicion_en_etapa": 24,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-12-Edwar-RONDON-BUITRAGO.jpg",
+  "descarga": "docs/diplomas/diploma-12-Edwar-RONDON-BUITRAGO.pdf"
  },
  {
   "id": "D47",
@@ -561,7 +653,9 @@
   "equipo": "Republica Dominicana",
   "posicion_en_etapa": 25,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-72-Steven-Manuel-POLANCO-ELENA.jpg",
+  "descarga": "docs/diplomas/diploma-72-Steven-Manuel-POLANCO-ELENA.pdf"
  },
  {
   "id": "D48",
@@ -573,7 +667,9 @@
   "equipo": "El Gran pollo",
   "posicion_en_etapa": 26,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-41-Camilo-Alfonso-ALVAREZ-CUY.jpg",
+  "descarga": "docs/diplomas/diploma-41-Camilo-Alfonso-ALVAREZ-CUY.pdf"
  },
  {
   "id": "D49",
@@ -585,7 +681,9 @@
   "equipo": "Team Medellín EPM",
   "posicion_en_etapa": 27,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-3-Oscar-Miguel-SEVILLA-RIVERA.jpg",
+  "descarga": "docs/diplomas/diploma-3-Oscar-Miguel-SEVILLA-RIVERA.pdf"
  },
  {
   "id": "D50",
@@ -597,7 +695,9 @@
   "equipo": "El Gran Pollo",
   "posicion_en_etapa": 28,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-42-Hugo-Alejandro-ALVAREZ-CUY.jpg",
+  "descarga": "docs/diplomas/diploma-42-Hugo-Alejandro-ALVAREZ-CUY.pdf"
  },
  {
   "id": "D51",
@@ -609,7 +709,9 @@
   "equipo": "Nu Colombia",
   "posicion_en_etapa": 29,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-65-Emerson-Ronaldo-GORDILLO.jpg",
+  "descarga": "docs/diplomas/diploma-65-Emerson-Ronaldo-GORDILLO.pdf"
  },
  {
   "id": "D52",
@@ -621,7 +723,9 @@
   "equipo": "Club Rafael Acevedo",
   "posicion_en_etapa": 30,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-15-Henry-ROSAS-GUTIERREZ.jpg",
+  "descarga": "docs/diplomas/diploma-15-Henry-ROSAS-GUTIERREZ.pdf"
  },
  {
   "id": "D53",
@@ -633,7 +737,9 @@
   "equipo": "Familia Espinel Sandoval",
   "posicion_en_etapa": 31,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-16-Fabian-ESPINEL-BAEZ.jpg",
+  "descarga": "docs/diplomas/diploma-16-Fabian-ESPINEL-BAEZ.pdf"
  },
  {
   "id": "D54",
@@ -645,7 +751,9 @@
   "equipo": "Tacama Oil",
   "posicion_en_etapa": 32,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-25-Nicolas-GUZMAN-MACIAS.jpg",
+  "descarga": "docs/diplomas/diploma-25-Nicolas-GUZMAN-MACIAS.pdf"
  },
  {
   "id": "D55",
@@ -657,7 +765,9 @@
   "equipo": "Gobernación del tolima",
   "posicion_en_etapa": 33,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-10-Diego-Fernando-CUERVO-NINO.jpg",
+  "descarga": "docs/diplomas/diploma-10-Diego-Fernando-CUERVO-NINO.pdf"
  },
  {
   "id": "D56",
@@ -669,7 +779,9 @@
   "equipo": "Café & Ciclismo - Vital seguros",
   "posicion_en_etapa": 34,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-46-Daniel-Alejandro-RINCON-VALCARCEL.jpg",
+  "descarga": "docs/diplomas/diploma-46-Daniel-Alejandro-RINCON-VALCARCEL.pdf"
  },
  {
   "id": "D57",
@@ -681,7 +793,9 @@
   "equipo": "Gi Group Simoldes",
   "posicion_en_etapa": 35,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-71-Andrei-BRAGUINI-ANDRE.jpg",
+  "descarga": "docs/diplomas/diploma-71-Andrei-BRAGUINI-ANDRE.pdf"
  },
  {
   "id": "D58",
@@ -693,7 +807,9 @@
   "equipo": "Colombielas",
   "posicion_en_etapa": 36,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-50-Sergio-Ivan-FERNANDEZ-FARFAN.jpg",
+  "descarga": "docs/diplomas/diploma-50-Sergio-Ivan-FERNANDEZ-FARFAN.pdf"
  },
  {
   "id": "D59",
@@ -705,7 +821,9 @@
   "equipo": "Gw Erco Sporfitness",
   "posicion_en_etapa": 37,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-28-Juan-Guillermo-PINTO-ARCHILA.jpg",
+  "descarga": "docs/diplomas/diploma-28-Juan-Guillermo-PINTO-ARCHILA.pdf"
  },
  {
   "id": "D60",
@@ -717,7 +835,9 @@
   "equipo": "Busbanzá",
   "posicion_en_etapa": 38,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-63-Jorge-Eliecer-RINCON-ALBARRACIN.jpg",
+  "descarga": "docs/diplomas/diploma-63-Jorge-Eliecer-RINCON-ALBARRACIN.pdf"
  },
  {
   "id": "D61",
@@ -729,7 +849,9 @@
   "equipo": "Dulipan",
   "posicion_en_etapa": 39,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-62-Juan-David-SARMIENTO-GALINDO.jpg",
+  "descarga": "docs/diplomas/diploma-62-Juan-David-SARMIENTO-GALINDO.pdf"
  },
  {
   "id": "D62",
@@ -741,7 +863,9 @@
   "equipo": "Tractorepuestos Avelino",
   "posicion_en_etapa": 40,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-8-Juan-Pablo-SOSSA-SANCHEZ.jpg",
+  "descarga": "docs/diplomas/diploma-8-Juan-Pablo-SOSSA-SANCHEZ.pdf"
  },
  {
   "id": "D63",
@@ -753,7 +877,9 @@
   "equipo": "Familia Velosa Huertas",
   "posicion_en_etapa": 41,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-61-Jose-Fernando-VELOSA-HUERTAS.jpg",
+  "descarga": "docs/diplomas/diploma-61-Jose-Fernando-VELOSA-HUERTAS.pdf"
  },
  {
   "id": "D64",
@@ -765,6 +891,8 @@
   "equipo": "Tuta boy",
   "posicion_en_etapa": 42,
   "estado_clasificacion": "Llegó",
-  "observacion": null
+  "observacion": null,
+  "imagen": "docs/diplomas/diploma-7-Wilson-Enrique-RODRIGUEZ-AMEZQUITA.jpg",
+  "descarga": "docs/diplomas/diploma-7-Wilson-Enrique-RODRIGUEZ-AMEZQUITA.pdf"
  }
 ]
