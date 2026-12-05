@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CircuitoTuta 2026 · Resultados y diplomas</title>
+  <title>CircuitoTuta 2026 · Resultados</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,25 +12,20 @@
     <p id="evento" class="evento"></p>
   </header>
 
-  <nav class="tabs" role="tablist">
-    <button class="tab active" data-tab="resultados" role="tab">Resultados</button>
-    <button class="tab" data-tab="diplomas" role="tab">Diplomas</button>
-  </nav>
-
   <main>
     <section id="panel-resultados" class="panel active">
       <div class="filtros">
         <input id="q-res" type="search" placeholder="Buscar por nombre, equipo o dorsal">
         <div class="row">
-          <select id="f-clasif" aria-label="Clasificación">
-            <option value="">Todas las clasificaciones</option>
-            <option value="ELITE/SUB23">ELITE/SUB23</option>
-            <option value="SUB23">SUB23</option>
-          </select>
           <select id="f-cat-res" aria-label="Categoría">
             <option value="">Todas las categorías</option>
             <option value="Elite">Elite</option>
             <option value="Sub23">Sub23</option>
+          </select>
+          <select id="f-clasif" aria-label="Clasificación">
+            <option value="">Todas las clasificaciones</option>
+            <option value="ELITE/SUB23">Clasificación ELITE/SUB23</option>
+            <option value="SUB23">Clasificación SUB23</option>
           </select>
           <select id="f-estado" aria-label="Estado">
             <option value="">Todos los estados</option>
@@ -44,27 +39,11 @@
       <ul id="lista-res" class="lista"></ul>
     </section>
 
-    <section id="panel-diplomas" class="panel">
-      <div class="filtros">
-        <input id="q-dip" type="search" placeholder="Buscar por nombre, equipo o dorsal">
-        <div class="row">
-          <select id="f-cat-dip" aria-label="Categoría">
-            <option value="">Todas las categorías</option>
-            <option value="Elite">Elite</option>
-            <option value="Sub23">Sub23</option>
-          </select>
-        </div>
-        <p class="conteo" id="count-dip"></p>
-      </div>
-      <ul id="lista-dip" class="lista"></ul>
-    </section>
-
     <section class="evidencia">
       <h2>Documentos originales</h2>
       <ul>
         <li><a href="docs/ETAPA.pdf" target="_blank" rel="noopener">Clasificación ELITE/SUB23 (PDF)</a></li>
         <li><a href="docs/ETAPA_SUB23.pdf" target="_blank" rel="noopener">Clasificación SUB23 (PDF)</a></li>
-        <li><a href="docs/DIPLOMAS.pdf" target="_blank" rel="noopener">Diplomas (PDF)</a></li>
       </ul>
     </section>
   </main>

@@ -3,8 +3,6 @@
   const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
   let resultados = [];
-  let diplomas = [];
-  let validacion = null;
 
   const fuenteUrl = { 'ETAPA.pdf': 'docs/ETAPA.pdf', 'ETAPA_SUB23.pdf': 'docs/ETAPA_SUB23.pdf' };
 
@@ -40,50 +38,17 @@
     }).join('');
   }
 
-  function renderDiplomas() {
-    const q = norm(document.getElementById('q-dip').value.trim());
-    const cat = document.getElementById('f-cat-dip').value;
-    const filtrados = diplomas.filter((d) =>
-      (!cat || d.categoria === cat) &&
-      (!q || norm(d.nombre).includes(q) || String(d.dorsal) === q || norm(d.equipo).includes(q))
-    );
-    document.getElementById('count-dip').textContent = `${filtrados.length} de ${diplomas.length} diplomas`;
-    const lista = document.getElementById('lista-dip');
-    if (!filtrados.length) { lista.innerHTML = '<li class="vacio">Sin diplomas con esos filtros.</li>'; return; }
-    lista.innerHTML = filtrados.map((d) => `
-      <li class="card">
-        <div class="cabeza"><span class="nombre">${esc(d.nombre)}</span><span class="badge">${esc(d.categoria)}</span></div>
-        <div class="meta">Dorsal ${esc(d.dorsal)}${d.equipo ? ' · ' + esc(d.equipo) : ''}</div>
-        <div class="meta">Tiempo en el diploma: ${esc(d.tiempo)}${d.posicion_en_etapa ? ' · Posición en la etapa: ' + esc(d.posicion_en_etapa) : ''}</div>
-        ${d.observacion ? `<div class="aviso">${esc(d.observacion)}</div>` : ''}
-        <a class="enlace" href="docs/DIPLOMAS.pdf#page=${d.pagina}" target="_blank" rel="noopener">Ver diploma original (página ${d.pagina})</a>
-      </li>`).join('');
-    if (validacion && cat === '' && !q) {
-      lista.insertAdjacentHTML('beforeend', `<li class="aviso">Filas de la clasificación sin diploma en el PDF: ${validacion.filas_sin_diploma.map((f) => `Dorsal ${esc(f.dorsal)} (${esc(f.estado)})`).join(', ')}.</li>`);
-    }
-  }
-
-  document.querySelectorAll('.tab').forEach((btn) => btn.addEventListener('click', () => {
-    document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b === btn));
-    document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + btn.dataset.tab));
-  }));
-
   ['q-res', 'f-clasif', 'f-cat-res', 'f-estado'].forEach((id) => document.getElementById(id).addEventListener('input', renderResultados));
-  ['q-dip', 'f-cat-dip'].forEach((id) => document.getElementById(id).addEventListener('input', renderDiplomas));
 
-  Promise.all([
-    fetch('data/resultados.json').then((r) => r.json()),
-    fetch('data/diplomas.json').then((r) => r.json()),
-    fetch('data/validacion.json').then((r) => r.json()),
-  ]).then(([res, dip, val]) => {
-    resultados = res.resultados;
-    diplomas = dip;
-    validacion = val;
-    const ev = res.evento;
-    document.getElementById('evento').textContent = `${ev.nombre} · ${ev.lugar} · ${ev.fecha} · ${ev.distancia}`;
-    renderResultados();
-    renderDiplomas();
-  }).catch(() => {
-    document.getElementById('lista-res').innerHTML = '<li class="vacio">No se pudieron cargar los datos.</li>';
-  });
+  fetch('data/resultados.json')
+    .then((r) => r.json())
+    .then((res) => {
+      resultados = res.resultados;
+      const ev = res.evento;
+      document.getElementById('evento').textContent = `${ev.nombre} · ${ev.distancia} total`;
+      renderResultados();
+    })
+    .catch(() => {
+      document.getElementById('lista-res').innerHTML = '<li class="vacio">No se pudieron cargar los datos.</li>';
+    });
 })();
