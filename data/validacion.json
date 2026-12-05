@@ -1,0 +1,26 @@
+{
+ "diplomas_con_diferencia": 22,
+ "filas_sin_diploma": [
+  {
+   "dorsal": 75,
+   "estado": "DNF",
+   "nombre_equipo": "David Sebastian RIAÑO PINEDA Dulipan"
+  },
+  {
+   "dorsal": 9,
+   "estado": "DNS",
+   "nombre_equipo": "Edwin AVILA Independiente"
+  },
+  {
+   "dorsal": 22,
+   "estado": "DNS",
+   "nombre_equipo": "Vladimir Yesid LOPEZ GIL"
+  },
+  {
+   "dorsal": 26,
+   "estado": "DNS",
+   "nombre_equipo": "David SUESCA Team Medellín EPM"
+  }
+ ],
+ "nota": "Revisión automática: cada diploma se comparó con la fila de la clasificación ELITE/SUB23 por dorsal y nombre. Los 42 que llegaron coinciden; las observaciones se muestran en la app."
+}
