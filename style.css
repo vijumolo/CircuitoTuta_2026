@@ -92,3 +92,5 @@ input[type="search"], select {
   .row { grid-template-columns: repeat(3, 1fr); }
   .filtros { grid-template-columns: 1fr; }
 }
+
+.visor { width: 100%; height: 460px; border: 1px solid #c3ccd6; border-radius: 8px; margin-top: 8px; background: #fff; }

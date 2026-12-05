@@ -40,27 +40,44 @@
     }).join('');
   }
 
+  // Muestra solo el diploma de una persona. Sin búsqueda no se muestra ninguno;
+  // si la búsqueda coincide con varias personas, se pide el dorsal.
   function renderDiplomas() {
     const q = norm(document.getElementById('q-dip').value.trim());
     const cat = document.getElementById('f-cat-dip').value;
-    const filtrados = diplomas.filter((d) =>
-      (!cat || d.categoria === cat) &&
-      (!q || norm(d.nombre).includes(q) || String(d.dorsal) === q || norm(d.equipo).includes(q))
-    );
-    document.getElementById('count-dip').textContent = `${filtrados.length} de ${diplomas.length} diplomas`;
     const lista = document.getElementById('lista-dip');
-    if (!filtrados.length) { lista.innerHTML = '<li class="vacio">Sin diplomas con esos filtros.</li>'; return; }
-    lista.innerHTML = filtrados.map((d) => `
+    const conteo = document.getElementById('count-dip');
+    if (!q) {
+      conteo.textContent = '';
+      lista.innerHTML = '<li class="vacio">Escribe el nombre o el dorsal del deportista para ver su diploma.</li>';
+      return;
+    }
+    const coincidencias = diplomas.filter((d) =>
+      (!cat || d.categoria === cat) &&
+      (norm(d.nombre).includes(q) || String(d.dorsal) === q)
+    );
+    conteo.textContent = '';
+    if (coincidencias.length === 0) {
+      const sinDip = validacion && validacion.filas_sin_diploma.find((f) => String(f.dorsal) === q || norm(f.nombre_equipo).includes(q));
+      lista.innerHTML = sinDip
+        ? `<li class="aviso">Este deportista aparece en la clasificación (${esc(sinDip.estado)}), pero no tiene diploma en el PDF.</li>`
+        : '<li class="vacio">No se encontró ningún diploma con ese nombre o dorsal.</li>';
+      return;
+    }
+    if (coincidencias.length > 1) {
+      lista.innerHTML = `<li class="aviso">Hay ${coincidencias.length} coincidencias. Escribe el dorsal para ver un solo diploma.</li>`;
+      return;
+    }
+    const d = coincidencias[0];
+    lista.innerHTML = `
       <li class="card">
         <div class="cabeza"><span class="nombre">${esc(d.nombre)}</span><span class="badge">${esc(d.categoria)}</span></div>
         <div class="meta">Dorsal ${esc(d.dorsal)}${d.equipo ? ' · ' + esc(d.equipo) : ''}</div>
         <div class="meta">Tiempo en el diploma: ${esc(d.tiempo)}${d.posicion_en_etapa ? ' · Posición en la etapa: ' + esc(d.posicion_en_etapa) : ''}</div>
         ${d.observacion ? `<div class="aviso">${esc(d.observacion)}</div>` : ''}
-        <a class="enlace" href="docs/DIPLOMAS.pdf#page=${d.pagina}" target="_blank" rel="noopener">Ver diploma original (página ${d.pagina})</a>
-      </li>`).join('');
-    if (validacion && cat === '' && !q) {
-      lista.insertAdjacentHTML('beforeend', `<li class="aviso">Filas de la clasificación sin diploma en el PDF: ${validacion.filas_sin_diploma.map((f) => `Dorsal ${esc(f.dorsal)} (${esc(f.estado)})`).join(', ')}.</li>`);
-    }
+        <iframe class="visor" title="Diploma de ${esc(d.nombre)}" src="docs/DIPLOMAS.pdf#page=${d.pagina}&view=FitH"></iframe>
+        <a class="enlace" href="docs/DIPLOMAS.pdf#page=${d.pagina}" target="_blank" rel="noopener">Abrir diploma original (página ${d.pagina})</a>
+      </li>`;
   }
 
   document.querySelectorAll('.tab').forEach((btn) => btn.addEventListener('click', () => {
