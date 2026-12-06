@@ -1,1 +1,19 @@
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencias y build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vercel
 .vercel
+
+# Editores / SO
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db

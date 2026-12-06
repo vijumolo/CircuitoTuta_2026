@@ -1,54 +1,54 @@
-# Circuito Tuta 2026 — Clasificación y Diplomas Virtuales
+# App — Circuito Tuta 2026
 
-App web responsiva que publica la clasificación del **XXVII Circuito Ciclístico
-Nacional "Ángel Miguel Sanabria" 2026** (Tuta - Boyacá) y el **diploma virtual**
-de cada deportista.
+Esta carpeta contiene la aplicación que se publica en
+**https://circuitotuta-2026.vercel.app**
 
-## Fuente de los datos
+Stack: Vite + React + TypeScript. Sin dependencias de UI externas.
 
-Todo el contenido proviene literalmente de dos archivos:
+## Comandos
 
-| Archivo | Contenido |
+```bash
+npm ci
+npm run dev       # servidor de desarrollo
+npm run build     # genera dist/
+npm run preview   # sirve dist/ localmente
+```
+
+El build completo (el que corre Vercel) está en el `vercel.json` de la raíz del
+repositorio.
+
+## Código
+
+| Archivo | Responsabilidad |
 |---|---|
-| `../ETAPA.pdf` | Clasificación de la etapa (puesto, dorsal, nombre, equipo, categoría, tiempo) |
-| `../DIPLOMAS.pdf` | 64 diplomas emitidos (una página por deportista) |
+| `src/types.ts` | Interfaces de los datos y tipo `Geometria` |
+| `src/utils.ts` | `normalizar()` — búsqueda sin tildes ni mayúsculas |
+| `src/App.tsx` | Carga los JSON, aplica filtros, calcula el resumen, abre el modal |
+| `src/components/Filtros.tsx` | Buscador, categoría, equipo y criterio de orden |
+| `src/components/Clasificacion.tsx` | Tabla para escritorio y tarjetas para móvil, desde los mismos datos |
+| `src/components/Diploma.tsx` | Modal con el diploma virtual en SVG |
+| `src/index.css` | Paleta (amarillo, gris, lila) y layout responsivo |
 
-No se inventa ni se completa ningún dato. Un dato ausente en el PDF se muestra
-como `—` o como diploma no emitido.
+## Datos (generados)
 
-## Regenerar los datos
+| Ruta | Contenido |
+|---|---|
+| `public/data/riders.json` | 68 filas de `ETAPA.pdf` con el estado y su diploma |
+| `public/data/diploma-geometry.json` | Geometría de texto de las 64 páginas de `DIPLOMAS.pdf` |
+| `public/assets/diploma-bg.png` | Placa del diploma (logos + foto), sin texto |
+| `public/assets/*.png` | Logos del evento |
+| `public/assets/tahoma.woff2` | Fuente incrustada en el PDF original, en WOFF2 |
+| `public/diplomas/dorsal-N.pdf` | Diploma descargable de cada deportista |
 
-```bash
-python ../build_data.py     # -> public/data/riders.json
-python ../build_assets.py   # -> public/data/diploma-geometry.json, public/assets/, public/diplomas/
-python ../verify.py         # coteja la app contra ETAPA.pdf y DIPLOMAS.pdf
-```
+Estos archivos **se generan**, no se editan a mano. La app solo los lee.
 
-`verify.py` falla si algún campo de la app difiere del PDF original.
+## Reglas que no se rompen
 
-## Desarrollo
-
-```bash
-npm install
-npm run dev
-npm run build
-npm run preview
-```
-
-## Estructura
-
-```
-public/data/riders.json           68 filas de la clasificación + su diploma
-public/data/diploma-geometry.json  geometría de texto de las 64 páginas de diploma
-public/assets/diploma-bg.png       placa del diploma (logos + foto) sin texto
-public/assets/tahoma.woff2         Tahoma incrustada en el PDF original
-public/diplomas/dorsal-N.pdf       diploma descargable de cada deportista
-src/components/Diploma.tsx         modal con el diploma virtual (SVG)
-src/components/Filtros.tsx         filtros de búsqueda
-src/components/Clasificacion.tsx   tabla (escritorio) y tarjetas (móvil)
-```
-
-## Publicación
-
-`vercel.json` define el build (`npm run build` → `dist`) y las cabeceras de
-caché para assets, diplomas y datos.
+1. **Ningún dato se inventa.** Todo lo que se muestra sale literal de
+   `docs/ETAPA.pdf` y `docs/DIPLOMAS.pdf`. Lo que el PDF no tiene se muestra
+   como `—` o "no emitido".
+2. **Solo se listan los que finalizaron.** DNF y DNS no aparecen en los
+   listados, pero sí permanecen en `riders.json` con su estado original.
+3. **El diploma es una reproducción fiel**, no un rediseño: la placa es la
+   imagen del PDF y el texto va en SVG con las coordenadas reales de cada span.
+4. **La paleta de la app no toca el diploma.** Son dos capas distintas.
