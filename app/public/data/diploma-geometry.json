@@ -1,0 +1,9080 @@
+{
+ "1": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Diego Andrés CAMARGO PINEDA",
+   "x0": 165.82,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "2",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:02",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Medellín EPM",
+   "x0": 297.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "2": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Faber Manuel CUCAITA MORALES",
+   "x0": 160.16,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "14",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:06",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Club deportivo orgullo Santa Roseño",
+   "x0": 212.06,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "3": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jhon Hayder GUATIBONZA BECERRA",
+   "x0": 138.14,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "18",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:02",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Flia. Molano Guatibonza",
+   "x0": 275.01,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "4": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Edwin Alejandro PATIÑO BELLO",
+   "x0": 171.46,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "20",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:04",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Super tienda la 26",
+   "x0": 304.03,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "5": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Maicol Stiven HERNANDEZ",
+   "x0": 209.18,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "21",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:03",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TEAM KSPO",
+   "x0": 337.02,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "6": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Sebastián AREVALO MOYA",
+   "x0": 209.95,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "23",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:02",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Pedaleando por Ventaquemada",
+   "x0": 238.76,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "7": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Yeferson Cebastian CAMARGO PINEDA",
+   "x0": 123.69,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "24",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:44",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Medellín EPM",
+   "x0": 297.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "8": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan Sebastian PINILLA BOLIVAR",
+   "x0": 157.53,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "27",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "0:33:15",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Gw Erco Sporfitness Autoservicio Doña Famy",
+   "x0": 170.58,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "9": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Yeison Sebastian CRUZ ARIAS",
+   "x0": 184.08,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "36",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "0:15:42",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team FunGero Redservi Tibana Umbita",
+   "x0": 199.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "10": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jack Brandon VARGAS HERRERA",
+   "x0": 166.56,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "37",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:04",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team FunGero Redservi Tibana Umbita",
+   "x0": 199.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "11": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Samuel Eduardo LEON SUESCA",
+   "x0": 179.11,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "39",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:03",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team FunGero Redservi Tibana Umbita",
+   "x0": 199.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "12": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jhon Fredy PAVA BELLO",
+   "x0": 227.46,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "40",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:58",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "El gran pollo",
+   "x0": 332.89,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "13": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Kenneth Mario Renato PAVA OJEDA",
+   "x0": 145.66,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "43",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:45",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "club Daniel Rincon",
+   "x0": 302.3,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "14": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "David Gustavo VARGAS VELANDIA",
+   "x0": 154.2,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "44",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:05",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Club Daniel Rincon",
+   "x0": 300.9,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "15": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Diego Alejandro PARDO ROJAS",
+   "x0": 177.92,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "53",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:02",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "MR2 Paipa",
+   "x0": 342.24,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "16": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Miller Esteban PLAZAS CAMARGO",
+   "x0": 161.28,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "55",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:03",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Real Cycling",
+   "x0": 334.04,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "17": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Andrés Felipe FERRUCHO BAYONA",
+   "x0": 154.38,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "56",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:03",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Kronos MTR",
+   "x0": 304.66,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "18": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Andrés Felipe CANGREJO VANEGAS",
+   "x0": 148.35,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "57",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:15:02",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Celucambio",
+   "x0": 306.78,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "19": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jhojan Sneider QUINTERO BERNAL",
+   "x0": 149.14,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "59",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:03",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "HyF Kronos",
+   "x0": 338.25,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "20": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jhonatan David SANCHEZ TORRES",
+   "x0": 154.3,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "60",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "0:53:09",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Gobernación del Putumayo bisicletas",
+   "x0": 210.23,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "21": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Robinson Fabian LOPEZ RIVERA",
+   "x0": 170.66,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "69",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:03",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "GW Erco Sportfitness Leonardo Avila Liberal",
+   "x0": 174.54,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "22": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "David Alejandro GONZALEZ",
+   "x0": 203.58,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "73",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:16:03",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": " /-1",
+   "x0": 366.91,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "23": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Wilmar Andres PAREDES",
+   "x0": 222.15,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "1",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:19",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "1. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Medellín EPM",
+   "x0": 297.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "24": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jefferson Armando RUIZ ACUÑA",
+   "x0": 168.69,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "68",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:20",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "2. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "GW Erco Sporfitness Autoservicio Doña Famy",
+   "x0": 169.2,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "25": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Adrian Camilo BUSTAMANTE RUDA",
+   "x0": 151.41,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "70",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:20",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "3. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Gi Group Simoldes",
+   "x0": 303.19,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "26": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "David Alejandro CAMARGO HERNANDEZ",
+   "x0": 114.2,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "67",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:20",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "4. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Juan Ca Punta de Anca",
+   "x0": 281.22,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "27": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Sebastian ALBARRACIN FONSECA",
+   "x0": 158.71,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "13",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:20",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "5. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Club Daniel Rincón",
+   "x0": 300.9,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "28": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Robert Andres PLAZAS FONSECA",
+   "x0": 166.45,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "30",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:23",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "6. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Sistecredito",
+   "x0": 305.35,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "29": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jeisson Ferney CASALLAS",
+   "x0": 216.14,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "4",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:23",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "7. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Hino one la red suzuki",
+   "x0": 284.38,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "30": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "José Misael URIAN CARO",
+   "x0": 219.76,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "6",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:23",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "8. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Sistecredito",
+   "x0": 305.35,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "31": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Cesar Nicolas PAREDES",
+   "x0": 231.58,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "77",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:10:26",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "9. /42",
+   "x0": 350.77,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Hino one la red suzuki",
+   "x0": 284.38,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "32": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Anderson CASTRO",
+   "x0": 267.56,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "11",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:48",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "10. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Club evolución tútence",
+   "x0": 280.94,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "33": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Alejandro PEÑA RODRIGUEZ",
+   "x0": 194.55,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "74",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "11. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "NU Colombia",
+   "x0": 330.69,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "34": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan Sebastián SAENZ MARIN",
+   "x0": 184.64,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "58",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "12. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Independiente",
+   "x0": 321.76,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "35": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan David URIAN CARO",
+   "x0": 222.32,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "76",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "13. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Sistecredito",
+   "x0": 305.35,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "36": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan Diego ESTUPIÑAN DIAZ",
+   "x0": 190.21,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "47",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "14. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team libertad",
+   "x0": 326.05,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "37": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Nelson Fabián JIMENEZ MAYORGA",
+   "x0": 152.81,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "45",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "15. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Club Daniel Rincón",
+   "x0": 300.9,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "38": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Johan Sneider HERNANDEZ FERNANDEZ",
+   "x0": 113.25,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "49",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "16. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Colombielas",
+   "x0": 334.61,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "39": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Andrés MANCIPE",
+   "x0": 275.68,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "5",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "17. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Odl team arepas sumerced",
+   "x0": 261.72,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "40": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Yeferson johani OLIVARES FUENTES",
+   "x0": 140.67,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "48",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "18. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team libertad",
+   "x0": 326.05,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "41": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Ivan Arturo OJEDA SOLANO",
+   "x0": 200.52,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "17",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "19. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Juan Ca Punta de Anca",
+   "x0": 281.22,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "42": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Steban LIZCA CARPETA",
+   "x0": 230.7,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "19",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "20. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Independiente",
+   "x0": 321.76,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "43": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Edwin Fabian RUBIO SIERRA",
+   "x0": 191.47,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "66",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "21. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Leonardo Avila Liberal 101-Santa Barbara",
+   "x0": 185.96,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "44": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Brandon Yesid URREGO VRGARA",
+   "x0": 166.04,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "34",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "22. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "SHC- Cycling Team-Papa",
+   "x0": 271.66,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "45": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan David BERNAL RINCON",
+   "x0": 194.45,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "64",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "23. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Cajica",
+   "x0": 365.01,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "46": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Edwar RONDON BUITRAGO",
+   "x0": 202.86,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "12",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "24. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "CRIC Nacional",
+   "x0": 323.67,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "47": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Steven Manuel POLANCO ELENA",
+   "x0": 169.49,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "72",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "25. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Republica Dominicana",
+   "x0": 283.84,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "48": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Camilo Alfonso ALVAREZ CUY",
+   "x0": 189.35,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "41",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "26. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "El Gran pollo",
+   "x0": 331.73,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "49": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Oscar Miguel SEVILLA RIVERA",
+   "x0": 182.41,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "3",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "27. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Team Medellín EPM",
+   "x0": 297.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "50": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Hugo Alejandro ALVAREZ CUY",
+   "x0": 184.94,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "42",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "28. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "El Gran Pollo",
+   "x0": 331.45,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "51": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Emerson Ronaldo GORDILLO",
+   "x0": 192.83,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "65",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "29. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Nu Colombia",
+   "x0": 331.67,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "52": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Henry ROSAS GUTIERREZ",
+   "x0": 214.6,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "15",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "30. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Club Rafael Acevedo",
+   "x0": 293.12,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "53": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Fabian ESPINEL BAEZ",
+   "x0": 243.04,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "16",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "31. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Familia Espinel Sandoval",
+   "x0": 271.5,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "54": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Nicolas GUZMAN MACIAS",
+   "x0": 217.52,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "25",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "32. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Tacama Oil",
+   "x0": 340.04,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "55": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Diego Fernando CUERVO NIÑO",
+   "x0": 178.61,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "10",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "33. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Gobernación del tolima",
+   "x0": 279.2,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "56": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Daniel Alejandro RINCON VALCARCEL",
+   "x0": 129.85,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "46",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "34. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Café & Ciclismo - Vital seguros",
+   "x0": 242.32,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "57": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Andrei BRAGUINI ANDRE",
+   "x0": 217.2,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "71",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "35. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Gi Group Simoldes",
+   "x0": 303.19,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "58": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Sergio Ivan FERNANDEZ FARFAN",
+   "x0": 163.77,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "50",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:50",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "36. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Colombielas",
+   "x0": 334.61,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "59": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan Guillermo PINTO ARCHILA",
+   "x0": 171.29,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "28",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:11:59",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "37. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Gw Erco Sporfitness",
+   "x0": 294.73,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "60": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Jorge Eliecer RINCON ALBARRACIN",
+   "x0": 145.13,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "63",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:12:01",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "38. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Busbanzá",
+   "x0": 347.22,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "61": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan David SARMIENTO GALINDO",
+   "x0": 156.26,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "62",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:12:04",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "39. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Dulipan",
+   "x0": 356.88,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "62": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Juan Pablo SOSSA SANCHEZ",
+   "x0": 197.11,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "8",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:12:12",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "40. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Tractorepuestos Avelino",
+   "x0": 273.98,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "63": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "José Fernando VELOSA HUERTAS",
+   "x0": 163.72,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "61",
+   "x0": 453.58,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:12:56",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "41. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Familia Velosa Huertas",
+   "x0": 280.83,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ],
+ "64": [
+  {
+   "text": "CERTIFICA LA PARTICIPACION DE",
+   "x0": 281.99,
+   "baseline": 175.42,
+   "y0": 162.42,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "titulo"
+  },
+  {
+   "text": "Wilson Enrique RODRIGUEZ AMEZQUITA",
+   "x0": 109.69,
+   "baseline": 219.74,
+   "y0": 191.74,
+   "size": 28.0,
+   "color": "#895c00",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DE LA CATEGORIA",
+   "x0": 336.13,
+   "baseline": 314.32,
+   "y0": 301.32,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "catLabel"
+  },
+  {
+   "text": "ELITE/SUB23",
+   "x0": 297.36,
+   "baseline": 347.3,
+   "y0": 319.3,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "7",
+   "x0": 459.94,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TIEMPO EN LA ETAPA",
+   "x0": 325.24,
+   "baseline": 475.89,
+   "y0": 462.89,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "tiempoLabel"
+  },
+  {
+   "text": "Este diploma emitido por tctsas es únicamente con fines",
+   "x0": 471.4,
+   "baseline": 575.81,
+   "y0": 564.81,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "informativos y como constancia de participación.",
+   "x0": 491.57,
+   "baseline": 592.14,
+   "y0": 581.14,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "TUTA - BOYACA, 17.01.2026",
+   "x0": 39.69,
+   "baseline": 581.48,
+   "y0": 570.48,
+   "size": 11.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "DORSAL No.",
+   "x0": 305.76,
+   "baseline": 259.41,
+   "y0": 239.41,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "dorsalLabel"
+  },
+  {
+   "text": "1:13:30",
+   "x0": 340.75,
+   "baseline": 514.54,
+   "y0": 486.54,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "POSICION EN LA ETAPA",
+   "x0": 314.59,
+   "baseline": 402.19,
+   "y0": 389.19,
+   "size": 13.0,
+   "color": "#000000",
+   "bold": true,
+   "role": "posLabel"
+  },
+  {
+   "text": "42. /42",
+   "x0": 341.87,
+   "baseline": 435.17,
+   "y0": 407.17,
+   "size": 28.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  },
+  {
+   "text": "Tuta boy",
+   "x0": 351.74,
+   "baseline": 287.76,
+   "y0": 267.76,
+   "size": 20.0,
+   "color": "#000000",
+   "bold": true,
+   "role": ""
+  }
+ ]
+}

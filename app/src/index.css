@@ -1,0 +1,825 @@
+/* ============================================================
+   Circuito Tuta 2026 — hoja de estilos
+   Paleta: amarillo, gris y lila.
+   ============================================================ */
+
+@font-face {
+  font-family: 'Tahoma Diploma';
+  src: url('./assets/tahoma.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  /* Amarillo — acento cálido */
+  --amarillo: #f4c430;
+  --amarillo-claro: #fbe08d;
+  --amarillo-suave: #fdf6e0;
+  --amarillo-oscuro: #8a6a05;
+
+  /* Lila — acento principal */
+  --lila: #7d5ba6;
+  --lila-claro: #b39ad4;
+  --lila-suave: #f2ecf9;
+  --lila-oscuro: #4e376d;
+
+  /* Grises */
+  --gris-900: #1e1c24;
+  --gris-800: #2c2934;
+  --gris-700: #454150;
+  --gris-600: #5f5a6c;
+  --gris-500: #837e8f;
+  --gris-400: #aaa5b4;
+  --gris-300: #ccc8d3;
+  --gris-200: #e4e1e9;
+  --gris-100: #f1eff4;
+  --gris-50: #f8f7fa;
+
+  --tinta: var(--gris-900);
+  --tinta-media: var(--gris-700);
+  --tinta-suave: var(--gris-600);
+  --linea: var(--gris-200);
+  --fondo: var(--gris-50);
+  --superficie: #ffffff;
+
+  --radio: 12px;
+  --radio-s: 8px;
+  --sombra: 0 1px 2px rgba(30, 28, 36, 0.05), 0 6px 20px rgba(30, 28, 36, 0.06);
+  --sombra-alta: 0 12px 48px rgba(30, 28, 36, 0.24);
+
+  --max: 1240px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--lila);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------- carga ------ */
+.cargando {
+  min-height: 60vh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  color: var(--tinta-media);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cargando__spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--gris-200);
+  border-top-color: var(--lila);
+  border-radius: 50%;
+  animation: girar 0.9s linear infinite;
+}
+
+.cargando__error {
+  color: var(--lila-oscuro);
+  font-weight: 600;
+  margin: 0;
+}
+
+.cargando code {
+  font-size: 0.85rem;
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: var(--radio-s);
+  padding: 8px 12px;
+  color: var(--tinta-suave);
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------------------------------------------------------- hero ------- */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  background: linear-gradient(155deg, #4e376d 0%, #3b3350 45%, var(--gris-900) 100%);
+  color: #fff;
+  padding: 20px 20px 30px;
+  border-bottom: 4px solid var(--amarillo);
+}
+
+.hero__logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: var(--max);
+  margin: 0 auto 20px;
+}
+
+.hero__logos img {
+  display: block;
+  object-fit: contain;
+}
+
+.hero__logos img:nth-child(1) {
+  width: clamp(42px, 8vw, 62px);
+  height: auto;
+}
+
+.hero__logos img:nth-child(2) {
+  width: clamp(160px, 42vw, 330px);
+  height: auto;
+}
+
+.hero__logos img:nth-child(3) {
+  width: clamp(50px, 12vw, 110px);
+  height: auto;
+}
+
+.hero__titulo {
+  max-width: var(--max);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero__titulo h1 {
+  font-size: clamp(1.35rem, 4.6vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+}
+
+.hero__sede {
+  margin: 8px 0 0;
+  color: var(--amarillo);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  font-size: clamp(0.85rem, 2.4vw, 1.05rem);
+}
+
+.hero__stats {
+  max-width: var(--max);
+  margin: 26px auto 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.hero__stats div {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radio-s);
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.hero__stats dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--gris-300);
+}
+
+.hero__stats dd {
+  margin: 4px 0 0;
+  font-size: clamp(1rem, 2.6vw, 1.3rem);
+  font-weight: 700;
+  color: var(--amarillo-claro);
+}
+
+/* ------------------------------------------------------ contenido ------ */
+.contenido {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 22px 20px 40px;
+}
+
+/* ------------------------------------------------------ resumen ------- */
+.resumen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.resumen__item {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-top: 3px solid var(--lila-claro);
+  border-radius: var(--radio-s);
+  padding: 12px 10px;
+  text-align: center;
+  box-shadow: var(--sombra);
+}
+
+.resumen__item:nth-child(even) {
+  border-top-color: var(--amarillo);
+}
+
+.resumen__valor {
+  display: block;
+  font-size: clamp(1.3rem, 3.6vw, 1.7rem);
+  font-weight: 800;
+  color: var(--lila-oscuro);
+  line-height: 1.1;
+}
+
+.resumen__etiqueta {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tinta-suave);
+}
+
+/* ------------------------------------------------------- filtros ------- */
+.filtros {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.filtros__fila {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.campo--buscador {
+  grid-column: span 2;
+}
+
+.campo__etiqueta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tinta-suave);
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--gris-300);
+  border-radius: var(--radio-s);
+  background: var(--gris-50);
+  font-size: 0.95rem;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  background: var(--superficie);
+  border-color: var(--lila);
+  box-shadow: 0 0 0 3px rgba(125, 91, 166, 0.16);
+}
+
+.filtros__pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--linea);
+}
+
+.interruptor {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.interruptor input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--lila);
+  cursor: pointer;
+}
+
+.filtros__conteo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: var(--tinta-media);
+}
+
+.filtros__conteo strong {
+  color: var(--lila-oscuro);
+  font-size: 1.05rem;
+}
+
+/* -------------------------------------------------------- tabla ------- */
+.tabla-envoltura {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  overflow-x: auto;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+.tabla thead th {
+  position: sticky;
+  top: 0;
+  background: var(--lila-suave);
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--lila-oscuro);
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--gris-300);
+  white-space: nowrap;
+}
+
+.tabla th.num,
+.tabla td.num {
+  text-align: center;
+  width: 1%;
+  white-space: nowrap;
+}
+
+.tabla tbody tr {
+  border-bottom: 1px solid var(--linea);
+  transition: background 0.12s;
+}
+
+.tabla tbody tr:last-child {
+  border-bottom: none;
+}
+
+.tabla tbody tr:hover {
+  background: var(--amarillo-suave);
+}
+
+.fila--podio {
+  background: var(--lila-suave);
+}
+
+.fila--podio:hover {
+  background: var(--lila-claro);
+}
+
+.celda-nombre {
+  font-weight: 600;
+  min-width: 200px;
+}
+
+.celda-equipo {
+  color: var(--tinta-media);
+  max-width: 240px;
+}
+
+.celda-tiempo {
+  font-variant-numeric: tabular-nums;
+  font-family: 'Tahoma Diploma', 'Segoe UI', monospace;
+  white-space: nowrap;
+}
+
+.puesto {
+  display: inline-block;
+  min-width: 38px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.puesto--clasificado {
+  background: var(--gris-100);
+  color: var(--gris-700);
+  border: 1px solid var(--gris-300);
+}
+
+.puesto--oro {
+  background: var(--amarillo);
+  color: var(--gris-900);
+  border: 1px solid var(--amarillo-oscuro);
+}
+
+.categoria {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border: 1px solid;
+}
+
+.categoria--elite {
+  background: var(--lila);
+  color: #fff;
+  border-color: var(--lila-oscuro);
+}
+
+.categoria--sub23 {
+  background: var(--amarillo);
+  color: var(--gris-900);
+  border-color: var(--amarillo-oscuro);
+}
+
+.sin-diploma {
+  font-size: 0.8rem;
+  color: var(--tinta-suave);
+  font-style: italic;
+}
+
+/* ------------------------------------------------------ tarjetas ------ */
+.tarjetas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: none;
+  gap: 12px;
+}
+
+.tarjeta {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-left: 4px solid var(--lila-claro);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 14px;
+}
+
+.tarjeta--podio {
+  border-left-color: var(--amarillo);
+  background: var(--gris-50);
+}
+
+.tarjeta__cabeza {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.tarjeta__dorsal {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--tinta-suave);
+  font-variant-numeric: tabular-nums;
+}
+
+.tarjeta__nombre {
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.tarjeta__equipo {
+  margin: 2px 0 10px;
+  font-size: 0.88rem;
+  color: var(--tinta-media);
+}
+
+.tarjeta__pie {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  color: var(--tinta);
+}
+
+.tarjeta__dato em {
+  display: block;
+  font-style: normal;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tinta-suave);
+}
+
+.tarjeta__sin-diploma {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--tinta-suave);
+  font-style: italic;
+}
+
+.vacio {
+  background: var(--superficie);
+  border: 1px dashed var(--gris-300);
+  border-radius: var(--radio);
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--tinta-media);
+}
+
+/* ------------------------------------------------------- botones ------- */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radio-s);
+  border: 1px solid var(--gris-300);
+  background: var(--superficie);
+  color: var(--tinta);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s, transform 0.08s;
+  white-space: nowrap;
+}
+
+.boton:hover {
+  background: var(--gris-100);
+  border-color: var(--gris-400);
+}
+
+.boton:active {
+  transform: translateY(1px);
+}
+
+.boton--primario {
+  background: var(--lila);
+  border-color: var(--lila);
+  color: #fff;
+}
+
+.boton--primario:hover {
+  background: var(--lila-oscuro);
+  border-color: var(--lila-oscuro);
+}
+
+.boton--diploma {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  color: var(--lila-oscuro);
+  border-color: var(--lila-claro);
+  background: var(--lila-suave);
+}
+
+.boton--diploma:hover {
+  background: var(--lila);
+  border-color: var(--lila);
+  color: #fff;
+}
+
+.boton--icono {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.boton--texto {
+  border: none;
+  background: none;
+  color: var(--lila);
+  padding: 4px 6px;
+  text-decoration: underline;
+}
+
+.boton--ancho {
+  width: 100%;
+}
+
+/* -------------------------------------------------------- diploma ------ */
+.diploma__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 28, 36, 0.8);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+  animation: aparecer 0.16s ease-out;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+}
+
+.diploma {
+  background: var(--superficie);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-alta);
+  width: min(1000px, 100%);
+  max-height: calc(100vh - 32px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.diploma__barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--linea);
+  background: var(--lila-suave);
+  flex-wrap: wrap;
+}
+
+.diploma__ident {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.diploma__ident strong {
+  font-size: 1rem;
+}
+
+.diploma__ident span {
+  font-size: 0.84rem;
+  color: var(--tinta-suave);
+}
+
+.diploma__acciones {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.diploma__placa {
+  --pad: 12px;
+  position: relative;
+  background: var(--gris-100);
+  padding: var(--pad);
+  overflow: auto;
+}
+
+/* El lienzo mantiene fondo y texto en la misma caja, así el SVG acompaña
+   al desplazamiento de la placa. */
+.diploma__lienzo {
+  position: relative;
+  width: 100%;
+}
+
+/* La placa gráfica del PDF original, como capa de fondo. */
+.diploma__fondo {
+  width: 100%;
+  aspect-ratio: 792 / 612;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-radius: 4px;
+  box-shadow: 0 6px 22px rgba(30, 28, 36, 0.2);
+}
+
+/* El texto, superpuesto con la geometría real del PDF. */
+.diploma__texto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  /* El texto del diploma usa la Tahoma incrustada en el PDF original. */
+  font-family: 'Tahoma Diploma', Tahoma, 'Segoe UI', sans-serif;
+}
+
+.diploma__nota {
+  margin: 0;
+  padding: 10px 16px;
+  font-size: 0.78rem;
+  color: var(--tinta-suave);
+  border-top: 1px solid var(--linea);
+  background: var(--gris-50);
+}
+
+/* ---------------------------------------------------------- pie -------- */
+.pie {
+  border-top: 1px solid var(--linea);
+  background: var(--superficie);
+  padding: 20px;
+  text-align: center;
+  color: var(--tinta-suave);
+  font-size: 0.84rem;
+}
+
+.pie p {
+  margin: 3px 0;
+}
+
+/* --------------------------------------------------- responsive ------- */
+@media (max-width: 860px) {
+  .tabla-envoltura {
+    display: none;
+  }
+
+  .tarjetas {
+    display: grid;
+  }
+
+  .campo--buscador {
+    grid-column: span 1;
+  }
+
+  .hero__logos img:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .contenido {
+    padding: 16px 12px 32px;
+  }
+
+  .hero {
+    padding: 14px 12px 22px;
+  }
+
+  .filtros {
+    padding: 13px;
+  }
+
+  .filtros__fila {
+    grid-template-columns: 1fr;
+  }
+
+  .resumen {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .diploma__placa {
+    --pad: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
